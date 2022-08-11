@@ -42,55 +42,55 @@ In order to cover all the areas needed to fulfill the project, the team has been
 
 **Producer:** Denis Deconinck
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FDenis%2Fprofile.jpg&w=384&q=75)
 
 * **GitHub account:** [Denisdrk](https://github.com/Denisdrk6)
 
 **Artist:** Carles Garriga
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FCarles%2Fprofile.jpeg&w=384&q=75)
 
 * **GitHub account:** [Carles](https://github.com/FireAlfa)
 
 **Artist:** Alex Gesti
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FAlex%2Fprofile.jpg&w=384&q=75)
 
 * **GitHub account:** [Alex Gesti - Pixel Cuak - Mr.Luigi001](https://github.com/alexgesti)
 
 **Programmer:** David González
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FDavidGonzalez%2Fprofile.jpg&w=384&q=75)
 
 * **GitHub account:** [David González](https://github.com/MagiX7)
 
 **Programmer:** Mario Hernandez
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FMario%2Fprofile.jpg&w=384&q=75)
 
 * **GitHub account:** [MarioHerFer](https://github.com/MHF13)
 
 **Designer:** Max Llovera
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FMaxLlovera%2Fprofile.jpeg&w=384&q=75)
 
 * **GitHub account:** [MaxLlovera](https://github.com/MaxLlovera)
 
 **Programmer:** Carlos Megia
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FCarlos%2Fprofile.jpeg&w=384&q=75)
 
 * **GitHub account:** [Carlos Megia](https://github.com/Chuchocoronel)
 
 **Designer:** Enric Morales
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FEnric%2Fprofile.jpg&w=384&q=75)
 
 * **GitHub account:** [enricmc19](https://github.com/enricmc19)
 
 **Programmer:** Alejandro Moreno
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FAlejandro%2Fprofile.png&w=384&q=75)
 
 * **GitHub account:** [Alejandro Moreno](https://github.com/JandroK)
 
@@ -103,37 +103,37 @@ In order to cover all the areas needed to fulfill the project, the team has been
 
 **Programmer:** Ignasi Pardo
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FIgnasi%2Fprofile.jpg&w=384&q=75)
 
 * **GitHub account:** [Ignasi Pardo Carbó](https://github.com/KuronoaScarlet)
 
 **Lead Designer:** Marc Pavon
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FMarcPavon%2Fprofile.jpg&w=384&q=75)
 
 * **GitHub account:** [Marc Pavon Llop](https://github.com/Marckitus)
 
 **Designer:** Albert Pou
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FAlbert%2Fprofile.jpg&w=384&q=75)
 
 * **GitHub account:** [Hydeon-git](https://github.com/Hydeon-git)
 
 **Designer:** Ismael Tejada
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FIsmael%2Fprofile.png&w=384&q=75)
 
 * **GitHub account:** [IsmaUPC](https://github.com/IsmaUPC)
 
 **Programmer:** Oriol Valverde
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FOriolValverde%2Fprofile.jpeg&w=384&q=75)
 
 * **GitHub account:** [Makinilla-maker](https://github.com/Makinilla-maker)
 
 **Lead Artist:** Pol Vázquez
 
-![]()
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FPolVazquez%2Fprofile.PNG&w=384&q=75)
 
 * **GitHub account:** [Pol Vazquez Porcar](https://github.com/AMADE128)
 
