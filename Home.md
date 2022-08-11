@@ -21,12 +21,18 @@ _Team Logo_
 In order to cover all the areas needed to fulfill the project, the team has been divided in three areas: Programming, Design and Art. Also the team has one producer and each area has it's respective lead.
 
 **Lead Programmer:** Himar Bravo
-* **GitHub account:** [himarsus](https://github.com/himar33)
 
 ![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FHimar%2Fprofile.jpg&w=384&q=75)
 
+* **GitHub account:** [himarsus](https://github.com/himar33)
+
+
 **Programmer:** Oscar Canales
+
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FOscarCanales%2Fprofile.jpg&w=384&q=75)
+
 * **GitHub account:** [Osvak](https://github.com/Osvak)
+
 
 **Programmer:** Isaac Colomer
 * **GitHub account:** [IsaaColomer](https://github.com/isaacolomer)
@@ -59,9 +65,11 @@ In order to cover all the areas needed to fulfill the project, the team has been
 * **GitHub account:** [Alejandro Moreno](https://github.com/JandroK)
 
 **Designer:** Pol Pallarés
-* **GitHub account:** [Zeta115](https://github.com/Zeta115)
 
 ![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/people/PolPallares/profile.png)
+
+* **GitHub account:** [Zeta115](https://github.com/Zeta115)
+
 
 **Programmer:** Ignasi Pardo
 * **GitHub account:** [Ignasi Pardo Carbó](https://github.com/KuronoaScarlet)
