@@ -3,7 +3,7 @@
 
 [Short game lore description (4/6 lines)]
 
-[Project NAME] is a tactical stealth game inspired by the RTT Commandos.
+[Project NAME] is a tactical stealth game inspired on the RTT Commandos.
 
 ![]()
 _Game Logo_
