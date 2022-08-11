@@ -66,7 +66,7 @@ In order to cover all the areas needed to fulfill the project, the team has been
 
 **Designer:** Pol Pallarés
 
-![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/people/PolPallares/profile.png)
+![](https://dune-fermen-s-rising-1qes2dov2-xaviervilarubio.vercel.app/_next/image?url=%2Fpeople%2FPolPallares%2Fprofile.png&w=384&q=75)
 
 * **GitHub account:** [Zeta115](https://github.com/Zeta115)
 
