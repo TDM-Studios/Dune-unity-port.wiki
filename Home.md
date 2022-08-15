@@ -1,9 +1,9 @@
 ## Welcome travelers!
-# [PROJECT NAME]
+# LOST SANDS
 
 Reti is the most powerfull succesor learning the desert's blessing, a power that many people in the world want to conquer, it is said that with this power if there's sand you have absolute power. Knowing this, Hirkus, the most powerfull army trying to take the world, has learnt about this power and have kidnaped Reti and her daughter thinking that this power is hereditary little do they know that her true stundent Ramil and his friend Keram are already on the move to reclaim their tribe's lands and take both Reti and Isanza home. 
 
-[Project NAME] is a tactical stealth game inspired on the RTT Commandos.
+Lost Sands is a tactical stealth game inspired on the RTT Commandos.
 
 ![]()
 _Game Logo_
