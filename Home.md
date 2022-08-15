@@ -12,7 +12,7 @@ _Game Logo_
 
 TDM is a group of students from the tird year of the Bachelor's degree in Video Game Design and Development in the UPC. The objective of our group for this project to port and redesing the game made at Project III.
 
-![]()
+![tdm_logo](https://user-images.githubusercontent.com/60131792/184663476-f7bc7023-8968-42ac-8257-d2b7b72ce3d9.png)
 
 _Team Logo_
 
